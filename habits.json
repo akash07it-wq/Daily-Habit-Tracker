@@ -1,0 +1,14 @@
+[
+    {
+        "name": "study python",
+        "completed": false
+    },
+    {
+        "name": "learn python",
+        "completed": false
+    },
+    {
+        "name": "java",
+        "completed": false
+    }
+]
